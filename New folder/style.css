@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Savithiri M | Portfolio</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Icons -->
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <a href="#" class="logo">Savithiri</a>
+
+  <i class='bx bx-menu' id="menu-icon"></i>
+
+  <nav class="navbar">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Skills</a>
+    <a href="#portfolio">Certificates</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section class="home" id="home">
+  <div class="home-content">
+    <h3>Hello, It's Me</h3>
+    <h1>Savithiri M</h1>
+    <h3>And I'm a <span>CSE Student</span></h3>
+
+    <p>
+      I am a 2nd-year Computer Science and Engineering student at
+      Sri Venkateswara College of Engineering.
+    </p>
+
+    <div class="social-media">
+      <a href="#"><i class='bx bxl-gmail'></i></a>
+    </div>
+
+    <a href="#contact" class="btn">Contact Me</a>
+  </div>
+
+  <img src="img/profile.jpg" alt="Profile Photo" class="profile-img">
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-img">
+    <img src="img/profile.jpg" alt="Profile">
+  </div>
+
+  <div class="about-content">
+    <h2 class="heading">About <span>Me</span></h2>
+    <h3>CSE Student</h3>
+    <p>
+      I am a 2nd-year Computer Science and Engineering student at
+      Sri Venkateswara College of Engineering. I am currently learning
+      HTML, CSS, and JavaScript and interested in web development.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="services" id="services">
+  <h2 class="heading">My <span>Skills</span></h2>
+
+  <div class="services-container">
+    <div class="services-box">
+      <i class='bx bxl-html5'></i>
+      <h3>HTML</h3>
+      <p>Learning and practicing HTML for web development.</p>
+    </div>
+
+    <div class="services-box">
+      <i class='bx bxl-css3'></i>
+      <h3>CSS</h3>
+      <p>Learning responsive design using CSS.</p>
+    </div>
+
+    <div class="services-box">
+      <i class='bx bxl-javascript'></i>
+      <h3>JavaScript</h3>
+      <p>Learning basic JavaScript for interactivity.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section class="portfolio" id="portfolio">
+  <h2 class="heading">My <span>Certificates</span></h2>
+
+  <div class="portfolio-container">
+    <div class="portfolio-box">
+      <img src="img/certificate1.jpg" alt="">
+    </div>
+
+    <div class="portfolio-box">
+      <img src="img/certificate2.jpg" alt="">
+    </div>
+
+    <div class="portfolio-box">
+      <img src="img/certificate3.jpg" alt="">
+    </div>
+
+    <div class="portfolio-box">
+      <img src="img/certificate4.jpg" alt="">
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2 class="heading">Contact <span>Me</span></h2>
+
+  <form>
+    <div class="input-box">
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+    </div>
+
+    <textarea cols="30" rows="10" placeholder="Your Message"></textarea>
+    <input type="submit" value="Send Message" class="btn">
+  </form>
+
+  <p style="text-align:center;">Email: msavithiri15@gmail.com</p>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-text">
+    <p>© 2025 Savithiri M | All Rights Reserved</p>
+  </div>
+
+  <div class="footer-iconTop">
+    <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+  </div>
+</footer>
+
+</body>
+</html>
